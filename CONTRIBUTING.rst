@@ -82,7 +82,7 @@ reStructuredText conventions
         Something worth noting.
 
 * Prefer explicit hyperlinks for external links, and connect terminology to
-  the glossary in ``doc/source/glossary.rst``.
+  the glossary in ``doc/source/reference/glossary.rst``.
 
 
 Documentation style guide
@@ -96,8 +96,8 @@ Documentation style guide
 * **Commands / code**: Specify the appropriate language for ``code-block``
   directives (``console``, ``yaml``, ``bash``, etc.).
 
-For detailed rST/Sphinx conventions, see the ``doc/source/documentation/``
-section.
+For detailed rST/Sphinx conventions, see the
+``doc/source/contributor/documentation/`` section.
 
 
 Code of Conduct
